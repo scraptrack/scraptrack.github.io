@@ -256,9 +256,20 @@ h3 { font-size: 20px; font-weight: 700; }
 /* Video */
 .watch { background: #fff; }
 .watch-grid { display: grid; grid-template-columns: 1fr 380px; gap: 64px; align-items: center; }
-.video-frame { border-radius: 34px; overflow: hidden; background: #11131f; padding: 10px; box-shadow: 0 40px 80px -30px rgba(0, 58, 18, .45); }
+.video-frame { position: relative; border-radius: 34px; overflow: hidden; background: #11131f; padding: 10px; box-shadow: 0 40px 80px -30px rgba(0, 58, 18, .45); }
 .video-frame video { display: block; width: 100%; aspect-ratio: 9 / 16; border-radius: 26px; background: #000; }
 @media (max-width: 960px) {
   .watch-grid { grid-template-columns: 1fr; }
   .video-frame { max-width: 360px; margin: 0 auto; }
 }
+
+.sound-on {
+  position: absolute; left: 50%; bottom: 74px; transform: translateX(-50%);
+  display: inline-flex; align-items: center; gap: 8px; white-space: nowrap;
+  padding: 10px 16px; border: 0; border-radius: 999px; cursor: pointer;
+  background: rgba(17, 19, 31, .78); color: #fff; font: 600 14px Inter, sans-serif;
+  backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+  box-shadow: 0 8px 24px -8px rgba(0, 0, 0, .5);
+}
+.sound-on:hover { background: rgba(17, 19, 31, .9); }
+.sound-on[hidden] { display: none; }
