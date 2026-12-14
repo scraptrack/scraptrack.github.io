@@ -83,12 +83,16 @@
     });
   }
 
+  // Any tap, click or key on the page lets the browser play sound: turn it on,
+  // and if that tap was on the video itself (which toggles play), keep it playing.
+  var unlockedAt = 0;
   function unlock() {
-    ["pointerdown", "keydown", "touchend"].forEach(function (t) {
-      document.removeEventListener(t, unlock, true);
-    });
     soundBlocked = false;
-    if (!userMuted && v.muted) { setMuted(false); v.volume = 1; }
+    if (!userMuted && v.muted && expectMuted) {
+      setMuted(false);
+      v.volume = 1;
+      unlockedAt = Date.now();
+    }
     showButton();
   }
   ["pointerdown", "keydown", "touchend"].forEach(function (t) {
@@ -107,6 +111,12 @@
   }, { threshold: [0, 0.6] }).observe(v);
 
   v.addEventListener("pause", function () {
+    if (!ours && !v.ended && Date.now() - unlockedAt < 800) {
+      // The tap that turned the sound on also paused it: carry on, now with sound.
+      ours = true;
+      v.play().catch(function () { ours = false; });
+      return;
+    }
     if (!ours && !v.ended) stoppedByUser = true;
     ours = false;
     showButton();
