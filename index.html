@@ -21,7 +21,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=4">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="stylesheet" href="styles.css?v=5">
 </head>
 <body>
 
@@ -35,6 +36,7 @@
       <a href="#features">Features</a>
       <a href="#paano">Paano gumagana</a>
       <a href="#faq">Mga tanong</a>
+      <a href="#contact">Contact</a>
     </nav>
     <a class="btn btn-small" href="#download">I-download</a>
   </div>
@@ -112,7 +114,7 @@
       <a class="btn btn-big" href="#download" style="margin-top:28px">I-download para sa Android</a>
     </div>
     <div class="video-frame">
-      <video id="ad" src="assets/scraptrack-ad.mp4" poster="assets/ad-poster.jpg" controls playsinline muted preload="metadata"></video>
+      <video id="ad" src="assets/scraptrack-ad.mp4" poster="assets/ad-poster.jpg" controls playsinline preload="metadata"></video>
       <button class="sound-on" id="soundOn" type="button" hidden>
         <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
         Pindutin para may tunog
@@ -307,6 +309,29 @@
 
 </main>
 
+<!-- Contact -->
+<section class="section contact" id="contact">
+  <div class="wrap">
+    <p class="eyebrow center">Makipag-ugnayan</p>
+    <h2 class="center">May tanong? Kausapin mo kami.</h2>
+    <p class="center muted contact-lead">Tutulungan ka naming i-setup ang ScrapTrack sa junkshop mo.</p>
+    <div class="contact-grid">
+      <a class="contact-card" href="tel:+639567556338">
+        <span class="c-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3.5l1.5 4.5-2 1.5a11 11 0 0 0 6 6l1.5-2 4.5 1.5V19a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span>
+        <span><small>Tawag o text</small><b>0956 755 6338</b></span>
+      </a>
+      <a class="contact-card" id="fbLink" href="#" target="_blank" rel="noopener" hidden>
+        <span class="c-ico fb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H7v4h3v7h4v-7h3l1-4h-4V8Z" fill="currentColor"/></svg></span>
+        <span><small>Facebook</small><b>ScrapTrack</b></span>
+      </a>
+      <a class="contact-card" href="mailto:scrapgo.dev@gmail.com">
+        <span class="c-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span>
+        <span><small>Email</small><b>scrapgo.dev@gmail.com</b></span>
+      </a>
+    </div>
+  </div>
+</section>
+
 <footer class="footer">
   <div class="wrap foot-row">
     <div>
@@ -319,30 +344,14 @@
     <div class="foot-links">
       <a href="#download">I-download</a>
       <a href="privacy.html">Privacy Policy</a>
+      <a href="#contact">Makipag-ugnayan</a>
+      <a href="tel:+639567556338">0956 755 6338</a>
       <a href="mailto:scrapgo.dev@gmail.com">scrapgo.dev@gmail.com</a>
     </div>
   </div>
   <div class="wrap"><p class="muted small copy">© 2026 ScrapTrack</p></div>
 </footer>
 
-<script>
-// The ad plays (muted, as browsers require) while it is on screen and pauses when it scrolls away.
-(function () {
-  var v = document.getElementById("ad"), btn = document.getElementById("soundOn");
-  if (!v || !("IntersectionObserver" in window)) return;
-  var stoppedByUser = false, ours = false;
-  function showButton() { btn.hidden = !(v.muted && !v.paused); }
-  new IntersectionObserver(function (entries) {
-    var e = entries[0];
-    if (e.isIntersecting && e.intersectionRatio >= 0.6) {
-      if (v.paused && !stoppedByUser && !v.ended) { ours = true; v.play().catch(function () {}); }
-    } else if (!v.paused) { ours = true; v.pause(); }
-  }, { threshold: [0, 0.6] }).observe(v);
-  v.addEventListener("pause", function () { if (!ours && !v.ended) stoppedByUser = true; ours = false; showButton(); });
-  v.addEventListener("play", function () { if (!ours) stoppedByUser = false; ours = false; showButton(); });
-  v.addEventListener("volumechange", showButton);
-  btn.addEventListener("click", function () { v.muted = false; v.volume = 1; if (v.paused) v.play(); showButton(); });
-})();
-</script>
+<script src="site.js?v=5" defer></script>
 </body>
 </html>
