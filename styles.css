@@ -331,3 +331,12 @@ h3 { font-size: 20px; font-weight: 700; }
   .js .reveal { opacity: 1; transform: none; transition: none; }
   .js .hero-copy > *, .js .phone, .js .float, .js .s-bar i, .js .s-row, .js .steps li.in .num { animation: none; }
 }
+
+/* Help page */
+.help-title { font-size: clamp(30px, 5vw, 44px); margin-bottom: 12px; }
+.help-group { font-size: 22px; margin: 40px 0 14px; }
+.steps-help { margin: 0; padding: 0 22px 18px 44px; color: var(--muted, #5b6b62); line-height: 1.6; }
+.steps-help li { margin-bottom: 8px; }
+.steps-help li::marker { color: #0E8A43; font-weight: 700; }
+.faq .help-note { margin: 0 22px 20px; padding: 12px 14px; border-radius: 12px; background: #E9F6ED; color: #212237; }
+.help-group + .faq { margin-top: 0; }
