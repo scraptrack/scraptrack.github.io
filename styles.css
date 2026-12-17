@@ -166,12 +166,20 @@ img { display: block; }
 .cert-view img { width: auto; height: auto; max-width: calc(100vw - 32px); max-height: calc(100dvh - 96px); background: #fff; }
 .cert-view button { display: block; margin: 0 0 8px auto; width: 44px; height: 44px; border: 0; border-radius: 50%; background: #fff; color: var(--ink); font-size: 26px; line-height: 1; cursor: pointer; }
 
-/* Privacy and Help pages */
-.doc { padding: 72px 0 104px; }
-.doc h1, .help-title { font-size: clamp(34px, 4.4vw, 48px); }
-.doc h2 { margin-top: 40px; font-size: 24px; }
-.doc p, .doc li { margin-top: 10px; color: var(--ink2); }
-.doc ul { padding-left: 22px; }
+/* Privacy Policy: a printed document on a desk */
+.desk { background: #e9eeeb; padding: 64px 20px 96px; }
+.paper { max-width: 820px; margin: 0 auto; padding: 64px 84px 80px; background: #fff; border: 1px solid #d9dfdb; font: 400 17px/1.7 "PT Serif", Georgia, serif; text-align: justify; hyphens: manual; }
+.paper-mark { margin: 0 auto 14px; }
+.paper h1 { text-align: center; font-size: 38px; letter-spacing: 0; line-height: 1.2; }
+.paper-date { margin: 8px 0 30px; text-align: center; font-size: 15px; color: var(--ink2); }
+.paper ol { margin: 28px 0 0; padding-left: 30px; display: grid; gap: 26px; }
+.paper ol > li { padding-left: 6px; }
+.paper h2, .paper h2 + p { display: inline; }
+.paper h2 { font-size: 17px; line-height: inherit; letter-spacing: 0; text-transform: uppercase; }
+.paper ul { list-style: disc; margin: 10px 0 0; padding-left: 22px; display: grid; gap: 7px; }
+
+/* Help page */
+.help-title { font-size: clamp(34px, 4.4vw, 48px); }
 .help-group { margin: 52px 0 16px; font-size: 25px; }
 .steps-help { margin: 0; padding: 0 0 18px 24px; color: var(--ink2); }
 .steps-help li { margin-bottom: 8px; }
@@ -211,6 +219,11 @@ img { display: block; }
   .about { grid-template-columns: 1fr; }
   .video-frame, .cert-large { width: 100%; max-width: 320px; margin: 0 auto; }
   .facts { grid-template-columns: 1fr; gap: 18px; }
+  .desk { padding: 20px 10px 56px; }
+  .paper { padding: 36px 22px 44px; font-size: 16px; text-align: left; }
+  .paper h1 { font-size: 30px; }
+  .paper h2 { font-size: 16px; }
+  .paper ol { padding-left: 24px; }
   .foot-grid { gap: 32px 24px; }
   .foot-brand, .foot-grid > div:last-child { grid-column: 1 / -1; }
 }
