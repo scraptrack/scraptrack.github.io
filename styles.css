@@ -341,26 +341,6 @@ h3 { font-size: 20px; font-weight: 700; }
 .faq .help-note { margin: 0 22px 20px; padding: 12px 14px; border-radius: 12px; background: #E9F6ED; color: #212237; }
 .help-group + .faq { margin-top: 0; }
 
-/* Registered business */
-.legit { display: grid; grid-template-columns: 1.1fr .9fr; gap: 64px; align-items: center; }
-.checks { list-style: none; padding: 0; margin: 28px 0 0; display: grid; gap: 12px; }
-.checks li { position: relative; padding-left: 32px; color: var(--ink2); }
-.checks li::before {
-  content: ""; position: absolute; left: 0; top: 3px; width: 20px; height: 20px; border-radius: 50%;
-  background: #eaf6ef url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='m6 12 4 4 8-8' fill='none' stroke='%230e8a43' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/13px no-repeat;
-}
-.cert { background: linear-gradient(150deg, var(--deep), #0b6b32 70%, var(--brand)); color: #fff; border-radius: 30px; padding: 36px; }
-.cert h3 { color: #fff; font-size: 26px; line-height: 1.2; }
-.cert dl { margin: 24px 0; }
-.cert dl div { display: flex; justify-content: space-between; gap: 20px; padding: 12px 0; border-top: 1px solid rgba(255, 255, 255, .18); }
-.cert dt { color: rgba(255, 255, 255, .82); }
-.cert dd { margin: 0; font-weight: 600; text-align: right; }
-.cert a { display: inline-block; padding: 12px 20px; border-radius: 999px; background: #fff; color: var(--deep); font-weight: 600; text-decoration: none; }
-.cert a:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
-.cert p { margin-top: 18px; font-size: 14px; color: rgba(255, 255, 255, .82); }
-@media (max-width: 960px) { .legit { grid-template-columns: 1fr; gap: 40px; } }
-@media (max-width: 680px) { .cert { padding: 28px 22px; } .cert h3 { font-size: 23px; } }
-
 /* DTI certificate in the footer */
 .foot-legal { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 18px 24px; margin-top: 28px; }
 .dti-pic { display: inline-flex; align-items: center; gap: 14px; color: var(--ink2); text-decoration: none; font-size: 14px; }
