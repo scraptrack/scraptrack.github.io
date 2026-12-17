@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=8">
+<link rel="stylesheet" href="styles.css?v=9">
 </head>
 <body>
 <header class="nav">
@@ -88,7 +88,18 @@
       <a href="mailto:scrapgo.dev@gmail.com">scrapgo.dev@gmail.com</a>
     </div>
   </div>
-  <div class="wrap"><p class="muted small copy">© 2026 ScrapTrack Software Development Services · DTI Business Name No. 8670428</p></div>
+  <div class="wrap foot-legal">
+    <a class="dti-pic" href="assets/dti-certificate.webp" target="_blank" rel="noopener">
+      <img src="assets/dti-certificate-small.webp" alt="" width="52" height="74" loading="lazy">
+      <span><b>Rehistrado sa DTI</b>Tingnan ang certificate</span>
+    </a>
+    <p class="muted small">© 2026 ScrapTrack Software Development Services</p>
+  </div>
+  <dialog class="cert-view" id="certView" aria-label="DTI certificate">
+    <button type="button" aria-label="Isara">×</button>
+    <img alt="DTI Certificate of Business Name Registration ng ScrapTrack Software Development Services, Business Name No. 8670428, valid mula Disyembre 17, 2026 hanggang Disyembre 17, 2031" data-src="assets/dti-certificate.webp" width="1000" height="1414">
+  </dialog>
 </footer>
+<script src="certificate.js" defer></script>
 </body>
 </html>
