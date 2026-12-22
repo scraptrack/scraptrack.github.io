@@ -10,23 +10,23 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=24">
+<link rel="stylesheet" href="styles.css?v=26">
 </head>
 <body>
 <header class="nav">
   <div class="wrap nav-row">
-    <a class="brand" href="index.html" aria-label="ScrapTrack, unang page">
+    <a class="brand" href="index.html" aria-label="ScrapTrack home">
       <img src="assets/symbol.webp" alt="" width="26" height="34">
       <img src="assets/wordmark.webp" alt="ScrapTrack" height="22" class="wordmark">
     </a>
     <nav class="links" aria-label="Main">
-      <a href="index.html#features">Ang app</a>
-      <a href="index.html#paano">Paano magsimula</a>
-      <a href="index.html#presyo">Presyo</a>
-      <a href="index.html#tungkol">Sino kami</a>
-      <a href="help.html">Tulong</a>
+      <a href="index.html#features">The app</a>
+      <a href="index.html#paano">How to start</a>
+      <a href="index.html#presyo">Pricing</a>
+      <a href="index.html#tungkol">About us</a>
+      <a href="help.html">Help</a>
     </nav>
-    <a class="btn btn-small" href="index.html#download">I-download</a>
+    <a class="btn btn-small" href="index.html#download">Download</a>
   </div>
 </header>
 
@@ -34,7 +34,7 @@
 <section class="section">
   <div class="wrap narrow">
     <h1 class="help-title">Paano kami makakatulong?</h1>
-    <h2 class="help-group">Araw-araw na gamit</h2>
+    <h2 class="help-group">Daily use</h2>
     <div class="faq">
       <details>
         <summary>Late akong nag-open. Magkano ang ilalagay ko?</summary>
@@ -70,7 +70,7 @@
         <p class="help-note">Nasa ibang screen pa rin ang lahat ng numero mo.</p>
       </details>
     </div>
-    <h2 class="help-group">Pag-login</h2>
+    <h2 class="help-group">Signing in</h2>
     <div class="faq">
       <details>
         <summary>Nakalimutan ko ang password ko</summary>
@@ -85,6 +85,10 @@
         <ol class="steps-help"><li>Hingin sa may-ari ang invite. Ipapadala ito sa email mo.</li><li>Sa login, pindutin ang “I have an invite”.</li><li>Ilagay ang email mo at ang invite code, tapos gumawa ng password.</li></ol>
         <p class="help-note">Huwag pindutin ang “Create account”: para lang iyon sa may-ari.</p>
       </details>
+      <details>
+        <summary>Gusto kong burahin ang account ko</summary>
+        <p>Nakasulat sa <a href="delete-account.html">Delete account</a> kung paano humiling, at kung ano ang mabubura at maiiwan.</p>
+      </details>
     </div>
   </div>
 </section>
@@ -93,7 +97,7 @@
     <h2>Hindi pa rin ayos? Kausapin mo kami.</h2>
     <p class="lead">Sabihin kung ano ang nangyari at anong phone ang gamit mo. Huwag ipadala ang password mo.</p>
     <dl class="facts">
-      <div><dt>Tawag o text</dt><dd><a href="tel:+639567556338">0956 755 6338</a></dd></div>
+      <div><dt>Call or text</dt><dd><a href="tel:+639567556338">0956 755 6338</a></dd></div>
       <div><dt>Email</dt><dd><a href="mailto:scrapgo.dev@gmail.com">scrapgo.dev@gmail.com</a></dd></div>
     </dl>
   </div>
@@ -103,7 +107,7 @@
 <footer class="footer">
   <div class="wrap foot-grid">
     <div class="foot-brand">
-      <a class="brand" href="index.html" aria-label="ScrapTrack, unang page">
+      <a class="brand" href="index.html" aria-label="ScrapTrack home">
       <img src="assets/symbol.webp" alt="" width="26" height="34">
       <img src="assets/wordmark.webp" alt="ScrapTrack" height="22" class="wordmark">
       </a>
@@ -111,19 +115,21 @@
     </div>
     <nav aria-label="ScrapTrack">
       <h2>ScrapTrack</h2>
-      <a href="index.html#features">Ang app</a>
-      <a href="index.html#presyo">Presyo</a>
-      <a href="index.html#download">I-download</a>
-      <a href="index.html#tungkol">Sino kami</a>
+      <a href="index.html#features">The app</a>
+      <a href="index.html#presyo">Pricing</a>
+      <a href="index.html#download">Download</a>
+      <a href="index.html#tungkol">About us</a>
     </nav>
-    <nav aria-label="Tulong">
-      <h2>Tulong</h2>
-      <a href="help.html">Help at support</a>
-      <a href="index.html#faq">Mga tanong</a>
+    <nav aria-label="Help">
+      <h2>Help</h2>
+      <a href="help.html">Help & support</a>
+      <a href="index.html#faq">FAQ</a>
       <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+      <a href="delete-account.html">Delete account</a>
     </nav>
     <div>
-      <h2>Makipag-ugnayan</h2>
+      <h2>Contact</h2>
       <a href="tel:+639567556338">0956 755 6338</a>
       <a href="mailto:scrapgo.dev@gmail.com">scrapgo.dev@gmail.com</a>
     </div>
@@ -137,7 +143,7 @@
   </div>
   <p class="wrap foot-note">Ang Loyverse ay trademark ng Loyverse Commerce Ltd. Hiwalay na produkto ang ScrapTrack at hindi ito gawa o ineendorso ng Loyverse.</p>
   <dialog class="cert-view" id="certView" aria-label="DTI certificate">
-    <button type="button" aria-label="Isara">×</button>
+    <button type="button" aria-label="Close">×</button>
     <img alt="DTI Certificate of Business Name Registration ng ScrapTrack Software Development Services, Business Name No. 8670428, valid mula Disyembre 17, 2026 hanggang Disyembre 17, 2031" data-src="assets/dti-certificate.webp?v=3" width="1000" height="1414">
   </dialog>
 </footer>

@@ -21,24 +21,24 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=24">
+<link rel="stylesheet" href="styles.css?v=26">
 </head>
 <body>
 
 <header class="nav">
   <div class="wrap nav-row">
-    <a class="brand" href="#top" aria-label="ScrapTrack, unang page">
+    <a class="brand" href="#top" aria-label="ScrapTrack home">
       <img src="assets/symbol.webp" alt="" width="26" height="34">
       <img src="assets/wordmark.webp" alt="ScrapTrack" height="22" class="wordmark">
     </a>
     <nav class="links" aria-label="Main">
-      <a href="#features">Ang app</a>
-      <a href="#paano">Paano magsimula</a>
-      <a href="#presyo">Presyo</a>
-      <a href="#tungkol">Sino kami</a>
-      <a href="help.html">Tulong</a>
+      <a href="#features">The app</a>
+      <a href="#paano">How to start</a>
+      <a href="#presyo">Pricing</a>
+      <a href="#tungkol">About us</a>
+      <a href="help.html">Help</a>
     </nav>
-    <a class="btn btn-small" href="#download">I-download</a>
+    <a class="btn btn-small" href="#download">Download</a>
   </div>
 </header>
 
@@ -50,12 +50,12 @@
       <h1>Alam mo ang bawat piso sa junkshop mo.</h1>
       <p class="lead">Ang staff ang nagre-record. Ikaw ang nakakakita ng resibo, metal, pera sa drawer at gastos ng bawat branch, kahit nasaan ka.</p>
       <div class="cta-row">
-        <a class="btn" href="#download">I-download para sa Android</a>
+        <a class="btn" href="#download">Download for Android</a>
         <span class="btn soon">iPhone: Coming soon</span>
       </div>
-      <p class="fine">Libre muna habang inihahanda ang subscription. Para sa Android 7.0 o mas bago.</p>
+      <p class="fine">Libre muna ngayon. Para sa Android 7.0 o mas bago. Kailangan ng Loyverse POS para kusang pumasok ang mga resibo.</p>
     </div>
-    <div class="phone"><img src="assets/app-overview.webp?v=2" alt="Ang Overview ng ScrapTrack: pera na natitira sa tatlong branch, binayad sa metal at bilang ng resibo" width="824" height="1780"></div>
+    <div class="phone"><img src="assets/app-overview.webp?v=3" alt="Ang Overview ng ScrapTrack: pera na natitira sa tatlong branch, binayad sa metal at bilang ng resibo" width="824" height="1780"></div>
   </div>
 </section>
 
@@ -85,26 +85,26 @@
   <div class="wrap">
     <h2>Ito mismo ang makikita mo sa app</h2>
     <p class="lead">Totoong screen ng ScrapTrack, gamit ang demo na junkshop.</p>
-    <div class="views">
+    <div class="views swipe" tabindex="0" role="region" aria-label="App screens">
       <article class="view">
-        <h3>Resibo mula sa POS</h3>
+        <h3>POS receipts</h3>
         <p>Kusang pumapasok ang mga resibo mula sa Loyverse POS ng branch mo. Hindi na ita-type ulit.</p>
-        <div class="view-shot"><img src="assets/app-receipts.webp" alt="Listahan ng mga resibo ng bawat branch sa ScrapTrack" width="824" height="940" loading="lazy"></div>
+        <div class="view-shot"><img src="assets/app-receipts.webp?v=2" alt="Listahan ng mga resibo ng bawat branch sa ScrapTrack" width="824" height="900" loading="lazy"></div>
       </article>
       <article class="view">
-        <h3>Metal na nabili</h3>
+        <h3>Metals bought</h3>
         <p>Ilang kilo at magkano ang bawat metal, sa bawat branch, sa petsang pipiliin mo.</p>
-        <div class="view-shot"><img src="assets/app-metals.webp" alt="Listahan ng metal na nabili, may timbang at halaga" width="824" height="940" loading="lazy"></div>
+        <div class="view-shot"><img src="assets/app-metals.webp?v=2" alt="Listahan ng metal na nabili, may timbang at halaga" width="824" height="900" loading="lazy"></div>
       </article>
       <article class="view">
-        <h3>Gastos at bale</h3>
+        <h3>Expenses and cash advances</h3>
         <p>May dahilan ang bawat gastos, at may pangalan ng tauhan ang bawat bale.</p>
-        <div class="view-shot"><img src="assets/app-expenses.webp" alt="Listahan ng gastos at bale ng mga tauhan" width="824" height="940" loading="lazy"></div>
+        <div class="view-shot"><img src="assets/app-expenses.webp?v=2" alt="Listahan ng gastos at bale ng mga tauhan" width="824" height="900" loading="lazy"></div>
       </article>
       <article class="view">
-        <h3>Magtanong sa ScrapTrack</h3>
+        <h3>Ask ScrapTrack</h3>
         <p>Itanong sa Tagalog o English. Sasagutin ito ng AI mula sa sarili mong mga record.</p>
-        <div class="view-shot"><img src="assets/app-ask.webp" alt="Screen kung saan puwedeng magtanong ang may-ari tungkol sa negosyo" width="824" height="940" loading="lazy"></div>
+        <div class="view-shot"><img src="assets/app-ask.webp?v=2" alt="Screen kung saan puwedeng magtanong ang may-ari tungkol sa negosyo" width="824" height="900" loading="lazy"></div>
       </article>
     </div>
   </div>
@@ -117,10 +117,10 @@
       <p class="lead">Wala pang isang minuto, mula sa resibo ng POS hanggang sa pagsara ng araw.</p>
     </div>
     <div class="video-frame">
-      <video id="ad" src="assets/scraptrack-ad.mp4?v=7" poster="assets/ad-poster.jpg?v=7" controls playsinline preload="metadata"></video>
+      <video id="ad" src="assets/scraptrack-ad.mp4?v=8" poster="assets/ad-poster.jpg?v=8" controls playsinline preload="metadata"></video>
       <button class="sound-on" id="soundOn" type="button" hidden>
         <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-        I-tap para may tunog
+        Tap for sound
       </button>
     </div>
   </div>
@@ -128,24 +128,24 @@
 
 <section class="section" id="paano">
   <div class="wrap">
-    <h2>Paano magsimula</h2>
+    <h2>How to start</h2>
     <ol class="steps">
-      <li><h3>Gumawa ng account</h3><p>I-download ang app, mag-sign up bilang may-ari, at ilagay ang pangalan ng junkshop mo.</p></li>
-      <li><h3>Idagdag ang mga branch</h3><p>I-connect ang Loyverse POS ng bawat isa para pumasok ang mga resibo.</p></li>
-      <li><h3>I-invite ang staff</h3><p>Bigyan ng invite code ang manager at cashier ng bawat branch.</p></li>
-      <li><h3>Buksan at tingnan</h3><p>Makikita mo ang lahat ng branch sa sarili mong phone.</p></li>
+      <li><h3>Create an account</h3><p>I-download ang app, mag-sign up bilang may-ari, at ilagay ang pangalan ng junkshop mo.</p></li>
+      <li><h3>Add your branches</h3><p>I-connect ang Loyverse POS ng bawat isa para pumasok ang mga resibo.</p></li>
+      <li><h3>Invite your staff</h3><p>Bigyan ng invite code ang manager at cashier ng bawat branch.</p></li>
+      <li><h3>Open and check</h3><p>Makikita mo ang lahat ng branch sa sarili mong phone.</p></li>
     </ol>
 
     <h2 class="who-title">Staff ang nagre-record. Ikaw ang nakakakita.</h2>
-    <div class="who">
+    <div class="who swipe" tabindex="0" role="region" aria-label="Owner and staff">
       <article class="who-owner">
-        <h3>May-ari</h3>
+        <h3>Owner</h3>
         <ul>
           <li>Nakikita ang pera at mga nabili ng lahat ng branch</li>
           <li>Nakikita kung kulang o sobra ang bilang sa pagsara</li>
           <li>Nakakapagtanong sa ScrapTrack tungkol sa negosyo</li>
         </ul>
-        <img src="assets/app-owner.webp" alt="Ang nakikita ng may-ari: pera, binayad sa metal at resibo ng bawat branch" width="824" height="860" loading="lazy">
+        <img src="assets/app-owner.webp?v=2" alt="Ang nakikita ng may-ari: pera, binayad sa metal at resibo ng bawat branch" width="824" height="1090" loading="lazy">
       </article>
       <article class="who-staff">
         <h3>Staff</h3>
@@ -154,28 +154,57 @@
           <li>Nire-record ang pera, gastos at bale</li>
           <li>Branch lang nila ang nakikita nila</li>
         </ul>
-        <img src="assets/app-staff.webp" alt="Ang nakikita ng staff: malalaking button para magdagdag ng pera, kumuha ng pera at isara ang araw" width="824" height="860" loading="lazy">
+        <img src="assets/app-staff.webp?v=2" alt="Ang nakikita ng staff: malalaking button para magdagdag ng pera, kumuha ng pera at isara ang araw" width="824" height="1090" loading="lazy">
       </article>
     </div>
+  </div>
+</section>
+
+<section class="section reviews-section" id="ratings" hidden data-api="https://sikgtxoiaquewdzwdpoa.supabase.co" data-key="sb_publishable_J4u7ZJZ9sewZpJIkSIQ3CA_S4Wz92s5">
+  <div class="wrap reviews">
+    <div class="reviews-head">
+      <div>
+        <h2>Ratings</h2>
+        <p class="lead">Real ratings from junkshop owners, sent from inside the app. We only show the ones the owner allowed.</p>
+      </div>
+      <div class="score" aria-live="polite">
+        <p class="score-num" id="ratingsAvg"></p>
+        <div><p class="stars" id="ratingsStars"></p><p class="score-note" id="ratingsCount"></p></div>
+      </div>
+    </div>
+    <div class="lane" id="ratingsLane">
+      <ul class="review-list swipe-sm" id="ratingsList"></ul>
+    </div>
+    <button class="lane-pause" id="ratingsPause" type="button" aria-label="Pause ratings" aria-pressed="false" hidden><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><rect class="i-pause" x="3" y="2" width="3" height="10" rx="1"/><rect class="i-pause" x="8" y="2" width="3" height="10" rx="1"/><path class="i-play" d="M4 2.5v9l7.5-4.5z"/></svg></button>
+
   </div>
 </section>
 
 <section class="section tint" id="presyo">
   <div class="wrap price-grid">
     <div>
-      <h2>Libre muna ngayon. Magkakaroon ng buwanang bayad.</h2>
-      <p class="lead">Inihahanda pa namin ang subscription at hindi pa final ang presyo. Ilalagay namin dito ang buong halaga at sasabihan ka sa app bago magsimula ang singil.</p>
+      <h2>₱500 bawat branch kada buwan. Libre muna ngayon.</h2>
+      <p class="lead">Ito ang planong presyo. Wala pa kaming sinisingil, at sasabihan ka sa app bago magsimula ang bayad.</p>
+      <table class="rates">
+        <caption>Magkano kada buwan kapag nagsimula na</caption>
+        <tbody>
+          <tr><th scope="row">1 branch</th><td>₱500</td></tr>
+          <tr><th scope="row">3 branch</th><td>₱1,500</td></tr>
+          <tr><th scope="row">5 branch</th><td>₱2,500</td></tr>
+        </tbody>
+      </table>
     </div>
     <div class="calc">
-      <h3>Kapag nagsimula ang subscription</h3>
+      <h3>When the subscription starts</h3>
       <ul class="plan">
-        <li>Buwanan ang bayad, ayon sa dami ng branch</li>
-        <li>May 7 araw na libreng trial ang bagong junkshop</li>
+        <li>Bukas na branch lang ang binibilang</li>
+        <li>May 7 araw na libreng trial ang bagong junkshop, para sa isang POS</li>
         <li>Walang setup fee at walang nakatagong singil</li>
         <li>GCash ang bayad, at walang kusang sisingilin sa iyo</li>
         <li>Puwedeng tumigil kahit kailan</li>
       </ul>
-      <a class="btn" href="#download">I-download nang libre</a>
+      <a class="btn" href="#download">Download free</a>
+      <p class="calc-foot">Hiwalay ang bayad sa Loyverse, kung mayroon. Basahin ang <a href="terms.html">Terms of Service</a>.</p>
     </div>
   </div>
 </section>
@@ -183,56 +212,78 @@
 <section class="section" id="tungkol">
   <div class="wrap about">
     <div>
-      <h2>Sino ang nasa likod ng ScrapTrack</h2>
+      <h2>About ScrapTrack</h2>
       <p class="lead">Gawa ang ScrapTrack ng ScrapTrack Software Development Services, isang rehistradong negosyo sa Naic, Cavite. Kung may tanong ka o kailangan mo ng tulong sa pag-setup, kausapin mo kami.</p>
       <dl class="facts" id="contact">
-        <div><dt>Tawag o text</dt><dd><a href="tel:+639567556338">0956 755 6338</a></dd></div>
+        <div><dt>Call or text</dt><dd><a href="tel:+639567556338">0956 755 6338</a></dd></div>
         <div><dt>Email</dt><dd><a href="mailto:scrapgo.dev@gmail.com">scrapgo.dev@gmail.com</a></dd></div>
         <div><dt>DTI Business Name No.</dt><dd>8670428</dd></div>
-        <div><dt>Valid hanggang</dt><dd>Disyembre 17, 2031</dd></div>
+        <div><dt>Valid until</dt><dd>Disyembre 17, 2031</dd></div>
       </dl>
-      <h3>Ang data mo</h3>
+      <h3>Your data</h3>
       <p>Naka-encrypt ang koneksyon ng app sa server. May sariling login ang bawat tao. Kapag may inayos o tinanggal na record ng pera, nananatili ito sa history. Nakasulat ang lahat sa <a href="privacy.html">Privacy Policy</a>.</p>
     </div>
     <a class="dti-pic cert-large" href="assets/dti-certificate.webp?v=3" target="_blank" rel="noopener">
       <img src="assets/dti-certificate.webp?v=3" alt="DTI Certificate of Business Name Registration ng ScrapTrack Software Development Services" width="1000" height="1414" loading="lazy">
-      <span>Palakihin ang DTI certificate</span>
+      <span>View DTI certificate</span>
     </a>
   </div>
 </section>
 
 <section class="section tint" id="download">
-  <div class="wrap dl-grid">
-    <div>
-      <h2>I-download ang ScrapTrack</h2>
-      <p class="lead">Version 1.0.0 para sa Android 7.0 o mas bago. 56.8&nbsp;MB ang file.</p>
-      <div class="cta-row"><a class="btn" id="apk" href="https://github.com/scraptrack/scraptrack.github.io/releases/latest/download/ScrapTrack.apk">I-download para sa Android</a><span class="btn soon">iPhone: Coming soon</span></div>
+  <div class="wrap">
+    <div class="dl-grid">
+      <div>
+        <h2>Download ScrapTrack</h2>
+        <p class="lead">Version 1.3.4, 59.8&nbsp;MB.</p>
+        <div class="cta-row"><a class="btn" id="apk" href="https://github.com/scraptrack/scraptrack.github.io/releases/latest/download/ScrapTrack.apk">Download for Android</a><span class="btn soon">iPhone: Coming soon</span></div>
+      </div>
+      <div class="need">
+        <h3>What you need</h3>
+        <ul>
+          <li>Android phone o tablet, version 7.0 o mas bago</li>
+          <li>Internet</li>
+          <li><b>Loyverse POS sa bawat branch</b>, para kusang pumasok ang mga resibo at metal. Kung wala nito, pera at gastos lang ang mailalagay mo.</li>
+        </ul>
+      </div>
     </div>
-    <div class="install">
-      <h3>Paano i-install</h3>
-        <ol>
-          <li>Pindutin ang <b>I-download para sa Android</b> gamit ang phone mo.</li>
-          <li>Buksan ang na-download na <b>ScrapTrack.apk</b>.</li>
-          <li>Kung sabihin ng phone na hindi ito galing sa Play Store, pindutin ang <b>Settings</b> at payagan ang <b>“Install unknown apps”</b> para sa browser o file manager mo.</li>
-          <li>Pindutin ang <b>Install</b>, at buksan ang ScrapTrack.</li>
-        </ol>
-        <p class="note">Bakit may babala? Wala pa sa Play Store ang ScrapTrack, kaya nagbababala ang Android sa lahat ng app na hindi galing doon. Mag-download lang sa website na ito.</p>
-        <details class="hash">
-          <summary>Para sa mga gustong mag-check ng file</summary>
-          <p>SHA-256 ng version 1.0.0:</p>
-          <code>b5046a7de0e3f7a14453437ec7bf50c360cc4a35e4fce6bd763188e860c487f0</code>
-        </details>
-    </div>
+
+    <h3 class="install-title">How to install</h3>
+    <p class="install-sub">Guhit lang ang mga ito. Puwedeng iba ang itsura o salita sa phone mo.</p>
+    <ol class="install swipe" tabindex="0" aria-label="How to install">
+      <li>
+        <div class="screen" aria-hidden="true"><div class="ask-box"><b>File might be harmful</b><p>Do you want to download ScrapTrack.apk anyway?</p><div><span>Cancel</span><span class="tap">Download anyway</span></div></div></div>
+        <p>I-download gamit ang phone mo. Kapag nagtanong, pindutin ang <b>Download anyway</b>.</p>
+      </li>
+      <li>
+        <div class="screen" aria-hidden="true"><div class="ask-box"><p>For your security, your phone currently isn’t allowed to install unknown apps from this source.</p><div><span>Cancel</span><span class="tap">Settings</span></div></div></div>
+        <p>Buksan ang <b>ScrapTrack.apk</b>. Kapag lumabas ito, pindutin ang <b>Settings</b>.</p>
+      </li>
+      <li>
+        <div class="screen" aria-hidden="true"><div class="ask-row"><b>Install unknown apps</b><div class="tap"><span>Allow from this source</span><i></i></div></div></div>
+        <p>I-on ang <b>Allow from this source</b>, tapos bumalik.</p>
+      </li>
+      <li>
+        <div class="screen" aria-hidden="true"><div class="ask-box"><b class="app-line"><img src="assets/favicon.png" alt="" width="30" height="30">ScrapTrack</b><p>Do you want to install this app?</p><div><span>Cancel</span><span class="tap">Install</span></div></div></div>
+        <p>Pindutin ang <b>Install</b>, at buksan ang ScrapTrack.</p>
+      </li>
+    </ol>
+    <p class="note">Bakit may babala? Wala pa sa Play Store ang ScrapTrack, kaya nagbababala ang Android gaya ng sa ibang app na hindi galing doon. Mag-download lang sa website na ito.</p>
+    <details class="hash">
+      <summary>Check the file</summary>
+      <p>SHA-256 ng version 1.3.4:</p>
+      <code>9ad339a9d2b7ebc53872f2b9d1ae21b5a7d6a448b04b136e19ad5f32088756d2</code>
+    </details>
   </div>
 </section>
 
 <section class="section" id="faq">
   <div class="wrap faq-wrap">
-    <h2>Mga madalas itanong</h2>
+    <h2>Frequently asked questions</h2>
     <div class="faq">
       <details>
         <summary>Magkano ang ScrapTrack?</summary>
-        <p>Libre muna ngayon. Magkakaroon ito ng buwanang bayad ayon sa dami ng branch, pero hindi pa final ang presyo. Sasabihan ka bago magsimula ang singil. <a href="#presyo">Basahin ang plano</a>.</p>
+        <p>Libre muna ngayon. Ang planong presyo ay ₱500 bawat branch kada buwan. Sasabihan ka sa app bago magsimula ang singil. <a href="#presyo">See the plan</a>.</p>
       </details>
       <details>
         <summary>Kailangan ko ba ng Loyverse POS?</summary>
@@ -271,7 +322,7 @@
 <footer class="footer">
   <div class="wrap foot-grid">
     <div class="foot-brand">
-      <a class="brand" href="#top" aria-label="ScrapTrack, unang page">
+      <a class="brand" href="#top" aria-label="ScrapTrack home">
       <img src="assets/symbol.webp" alt="" width="26" height="34">
       <img src="assets/wordmark.webp" alt="ScrapTrack" height="22" class="wordmark">
       </a>
@@ -279,19 +330,21 @@
     </div>
     <nav aria-label="ScrapTrack">
       <h2>ScrapTrack</h2>
-      <a href="#features">Ang app</a>
-      <a href="#presyo">Presyo</a>
-      <a href="#download">I-download</a>
-      <a href="#tungkol">Sino kami</a>
+      <a href="#features">The app</a>
+      <a href="#presyo">Pricing</a>
+      <a href="#download">Download</a>
+      <a href="#tungkol">About us</a>
     </nav>
-    <nav aria-label="Tulong">
-      <h2>Tulong</h2>
-      <a href="help.html">Help at support</a>
-      <a href="#faq">Mga tanong</a>
+    <nav aria-label="Help">
+      <h2>Help</h2>
+      <a href="help.html">Help & support</a>
+      <a href="#faq">FAQ</a>
       <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+      <a href="delete-account.html">Delete account</a>
     </nav>
     <div>
-      <h2>Makipag-ugnayan</h2>
+      <h2>Contact</h2>
       <a href="tel:+639567556338">0956 755 6338</a>
       <a href="mailto:scrapgo.dev@gmail.com">scrapgo.dev@gmail.com</a>
     </div>
@@ -305,12 +358,13 @@
   </div>
   <p class="wrap foot-note">Ang Loyverse ay trademark ng Loyverse Commerce Ltd. Hiwalay na produkto ang ScrapTrack at hindi ito gawa o ineendorso ng Loyverse.</p>
   <dialog class="cert-view" id="certView" aria-label="DTI certificate">
-    <button type="button" aria-label="Isara">×</button>
+    <button type="button" aria-label="Close">×</button>
     <img alt="DTI Certificate of Business Name Registration ng ScrapTrack Software Development Services, Business Name No. 8670428, valid mula Disyembre 17, 2026 hanggang Disyembre 17, 2031" data-src="assets/dti-certificate.webp?v=3" width="1000" height="1414">
   </dialog>
 </footer>
 
 <script src="site.js?v=10" defer></script>
 <script src="certificate.js?v=2" defer></script>
+<script src="ratings.js?v=6" defer></script>
 </body>
 </html>
